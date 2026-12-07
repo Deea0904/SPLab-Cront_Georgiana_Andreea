@@ -818,3 +818,41 @@ Caused by: org.hibernate.MappingException: Plural attribute [com.example.labsp.B
 2026-11-23T23:32:48.982+02:00  INFO 17168 --- [LabSP] [http-nio-8080-exec-1] c.e.labsp.filters.RequestLoggingFilter   : AFTER  GET /books-sse -> status 200
 2026-11-23T23:32:48.982+02:00  INFO 17168 --- [LabSP] [http-nio-8080-exec-2] c.e.labsp.filters.RequestLoggingFilter   : AFTER  GET /books-sse -> status 200
 2026-11-23T23:32:48.982+02:00  INFO 17168 --- [LabSP] [http-nio-8080-exec-3] c.e.labsp.filters.RequestLoggingFilter   : AFTER  GET /books-sse -> status 200
+2026-12-07T15:29:17.369+02:00  INFO 48632 --- [LabSP] [main] com.example.labsp.LabSpApplication       : Starting LabSpApplication using Java 25 with PID 48632 (C:\Users\LENOVO\Documents\Facultate 3\LabSP\target\classes started by LENOVO in C:\Users\LENOVO\Documents\Facultate 3\LabSP)
+2026-12-07T15:29:17.373+02:00  INFO 48632 --- [LabSP] [main] com.example.labsp.LabSpApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-12-07T15:29:18.350+02:00  INFO 48632 --- [LabSP] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-07T15:29:18.432+02:00  INFO 48632 --- [LabSP] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 68 ms. Found 2 JPA repository interfaces.
+2026-12-07T15:29:19.087+02:00  INFO 48632 --- [LabSP] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-07T15:29:19.173+02:00  INFO 48632 --- [LabSP] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1738 ms
+2026-12-07T15:29:19.483+02:00  INFO 48632 --- [LabSP] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-07T15:29:19.572+02:00  INFO 48632 --- [LabSP] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.5.Final
+2026-12-07T15:29:20.197+02:00  INFO 48632 --- [LabSP] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-07T15:29:20.245+02:00  INFO 48632 --- [LabSP] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-07T15:29:20.576+02:00  INFO 48632 --- [LabSP] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:file:~/h2db/booksdb user=SA
+2026-12-07T15:29:20.579+02:00  INFO 48632 --- [LabSP] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-07T15:29:20.618+02:00  WARN 48632 --- [LabSP] [main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-07T15:29:20.650+02:00  INFO 48632 --- [LabSP] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:file:~/h2db/booksdb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: BOOKSDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-07T15:29:22.152+02:00  INFO 48632 --- [LabSP] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-07T15:29:22.239+02:00  INFO 48632 --- [LabSP] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-07T15:29:22.342+02:00  INFO 48632 --- [LabSP] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-07T15:29:22.513+02:00  WARN 48632 --- [LabSP] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-07T15:29:22.537+02:00  INFO 48632 --- [LabSP] [main] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page: class path resource [public/index.html]
+2026-12-07T15:29:22.884+02:00  INFO 48632 --- [LabSP] [main] o.s.b.h.a.H2ConsoleAutoConfiguration     : H2 console available at '/h2-console'. Database available at 'jdbc:h2:file:~/h2db/booksdb'
+2026-12-07T15:29:22.951+02:00  INFO 48632 --- [LabSP] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-07T15:29:22.958+02:00  INFO 48632 --- [LabSP] [main] com.example.labsp.LabSpApplication       : Started LabSpApplication in 6.261 seconds (process running for 7.297)
+2026-12-07T15:29:22.962+02:00  INFO 48632 --- [LabSP] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-07T15:29:22.973+02:00  INFO 48632 --- [LabSP] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-07T15:29:22.978+02:00  INFO 48632 --- [LabSP] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-07T15:29:22.980+02:00  INFO 48632 --- [LabSP] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-07T15:29:23.014+02:00  INFO 48632 --- [LabSP] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
