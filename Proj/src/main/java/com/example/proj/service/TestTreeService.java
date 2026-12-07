@@ -15,6 +15,7 @@ import com.example.proj.repository.TestSuiteRepository;
 import org.springframework.stereotype.Service;
 import com.example.proj.visitor.TreeBuilderVisitor;
 import org.springframework.transaction.annotation.Transactional;
+import com.example.proj.visitor.SummaryVisitor;
 
 import java.util.List;
 
@@ -76,5 +77,19 @@ public class TestTreeService {
         Scenario scenario = scenarioRepository.findById(scenarioId)
                 .orElseThrow(() -> new NotFoundException("Scenario " + scenarioId + " not found"));
         return scenario.accept(new TreeBuilderVisitor());
+    }
+
+    @Transactional(readOnly = true)
+    public SummaryResponse getSuiteSummary(Long suiteId) {
+        TestSuite suite = suiteRepository.findById(suiteId)
+                .orElseThrow(() -> new NotFoundException("Suite " + suiteId + " not found"));
+        return suite.accept(new SummaryVisitor());
+    }
+
+    @Transactional(readOnly = true)
+    public SummaryResponse getScenarioSummary(Long scenarioId) {
+        Scenario scenario = scenarioRepository.findById(scenarioId)
+                .orElseThrow(() -> new NotFoundException("Scenario " + scenarioId + " not found"));
+        return scenario.accept(new SummaryVisitor());
     }
 }

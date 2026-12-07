@@ -57,4 +57,14 @@ public class TreeController {
     public TreeNodeResponse getScenarioTree(@PathVariable Long scenarioId) {
         return service.getScenarioTree(scenarioId);
     }
+
+    @GetMapping("/suites/{suiteId}/summary")
+    public SummaryResponse getSuiteSummary(@PathVariable Long suiteId) {
+        return service.getSuiteSummary(suiteId);
+    }
+
+    @GetMapping("/scenarios/{scenarioId}/summary")
+    public SummaryResponse getScenarioSummary(@PathVariable Long scenarioId) {
+        return service.getScenarioSummary(scenarioId);
+    }
 }
