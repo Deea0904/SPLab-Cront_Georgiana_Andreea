@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TriageTestLab</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>TriageTestLab</h1>
+    <p>Teste pentru triaj medical: suita &rarr; scenariu &rarr; caz de test (date fictive)</p>
+</header>
+
+<div id="message" class="message hidden"></div>
+
+<main>
+    <section class="column">
+        <div class="card">
+            <h2>Adauga suita</h2>
+            <form id="suite-form">
+                <label>Nume <input name="name" required></label>
+                <label>Descriere <input name="description"></label>
+                <button type="submit">Adauga suita</button>
+            </form>
+        </div>
+
+        <div class="card">
+            <h2>Adauga scenariu</h2>
+            <form id="scenario-form">
+                <label>Suita <select name="suiteId" id="suite-select" required></select></label>
+                <label>Nume <input name="name" required></label>
+                <button type="submit">Adauga scenariu</button>
+            </form>
+        </div>
+
+        <div class="card">
+            <h2>Adauga caz de test</h2>
+            <form id="case-form">
+                <label>Scenariu <select name="scenarioId" id="scenario-select" required></select></label>
+                <label>Descriere pacient (fictiv)
+                    <textarea name="patientDescription" rows="2" required></textarea></label>
+                <label>Nivel asteptat (1-5)
+                    <input name="expectedLevel" type="number" min="1" max="5" required></label>
+                <label>Raspuns LLM (introdus manual)
+                    <textarea name="llmOutput" rows="2"></textarea></label>
+                <label>Nivel dat de LLM (1-5)
+                    <input name="llmLevel" type="number" min="1" max="5" required></label>
+                <label>Scor (0-10)
+                    <input name="score" type="number" min="0" max="10" required></label>
+                <button type="submit">Adauga caz</button>
+            </form>
+        </div>
+    </section>
+
+    <section class="column">
+        <div class="card">
+            <h2>Arbore</h2>
+            <div id="tree"></div>
+        </div>
+
+        <div class="card">
+            <h2>Rezumat</h2>
+            <div id="summary"><p class="empty">Apasa butonul Summary de la o suita sau de la un scenariu.</p></div>
+        </div>
+    </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
